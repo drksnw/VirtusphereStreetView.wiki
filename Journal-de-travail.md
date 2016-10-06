@@ -2,6 +2,9 @@
 
 | Date | Heures | Travail accompli | Remarques/Objectifs atteints/Difficultés |
 |:----:|:------:|:----------------:|------------------------------------------|
+|06.10.16|10h15-11h05|Début écriture application serveur|L'application récupère le déplacement de la souris, et replace la souris au centre de l'écran. Implémentation d'un KeyPressEvent afin de pouvoir quitter l'application. La souris est déplacée à l'aide du Robot Java AWT (java.awt.Robot). Aucune difficulté notable n'a survenu lors du développement de cette partie.|
+|06.10.16|10h00-10h15|Séance hebdomadaire|Présentation des divers documents écrits pendant la semaine. Définition d'un milestone: Application serveur fonctionnelle jeudi 20.10.16. Utilisation de GitHub plutôt que de la forge de l'école|
+|06.10.16|08h30-10h00|Fin planification|N/A|
 |05.10.16|17h15-17h30|Suite de l'écriture du document d'analyse|Ecriture d'une section sur le choix entre TCP et UDP|
 |05.10.16|16h45-17h15|Réflexion et écriture du protocole de communication|Le protocole final est très simple. Il est juste composé d'une commande envoyée par le serveur qui donne les déplacements de la souris en x,y, ainsi que d'une commande "ping" envoyée par le client pour s'assurer que la connexion est toujours établie. Vu que le protocole choisi est TCP, nous n'avons pas besoin d'envoyer une confirmation de récéption du paquet, vu que ceci est automatiquement géré par TCP.|
 |05.10.16|16h30-16h45|Modification planification|N/A|
