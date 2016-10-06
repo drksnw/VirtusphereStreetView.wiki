@@ -2,6 +2,7 @@
 
 | Date | Heures | Travail accompli | Remarques/Objectifs atteints/Difficultés |
 |:----:|:------:|:----------------:|------------------------------------------|
+|06.10.16|11h10-11h30|Ecriture JavaDoc pour la classe ScreenHelper|N/A|
 |06.10.16|11h05-11h10|Mise à jour du journal de travail|N/A|
 |06.10.16|10h15-11h05|Début écriture application serveur|L'application récupère le déplacement de la souris, et replace la souris au centre de l'écran. Implémentation d'un KeyPressEvent afin de pouvoir quitter l'application. La souris est déplacée à l'aide du Robot Java AWT (java.awt.Robot). Aucune difficulté notable n'a survenu lors du développement de cette partie.|
 |06.10.16|10h00-10h15|Séance hebdomadaire|Présentation des divers documents écrits pendant la semaine. Définition d'un milestone: Application serveur fonctionnelle jeudi 20.10.16. Utilisation de GitHub plutôt que de la forge de l'école|
