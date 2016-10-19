@@ -2,7 +2,7 @@
 
 | Date | Heures | Travail accompli | Remarques/Objectifs atteints/Difficultés |
 |:----:|:------:|:----------------:|------------------------------------------|
-|19.10.16|10h35-11h30|Suite application serveur|La partie TCP est désormais implémentée et fonctionnelle, en tout cas lors des tests avec netcat. Aucun problème particulier n'a survenu lors de l'implémentation de cette partie. Le serveur TCP est très simple et fonctionne avec des threads, afin d'éviter que les boucles infinies situées dans le serveur (Attente de nouvelle connexion) ne bloquent pas le thread principal qui récupère les mouvements de la souris.|
+|19.10.16|10h35-11h30|Suite application serveur|La partie TCP est désormais implémentée et fonctionnelle, en tout cas lors des tests avec netcat. Aucun problème particulier n'a survenu lors de l'implémentation de cette partie. Le serveur TCP est très simple et fonctionne avec des threads, afin d'éviter que les boucles infinies situées dans le serveur (Attente de nouvelle connexion) ne bloquent pas le thread principal qui récupère les mouvements de la souris. Il reste encore à déterminer la sensibilité de la Virtusphère, afin de savoir si l'utilisation avec les paramètres actuels est possible.|
 |06.10.16|11h10-11h30|Ecriture JavaDoc pour la classe ScreenHelper|N/A|
 |06.10.16|11h05-11h10|Mise à jour du journal de travail|N/A|
 |06.10.16|10h15-11h05|Début écriture application serveur|L'application récupère le déplacement de la souris, et replace la souris au centre de l'écran. Implémentation d'un KeyPressEvent afin de pouvoir quitter l'application. La souris est déplacée à l'aide du Robot Java AWT (java.awt.Robot). Aucune difficulté notable n'a survenu lors du développement de cette partie.|
