@@ -2,6 +2,9 @@
 
 | Date | Heures | Travail accompli | Remarques/Objectifs atteints/Difficultés |
 |:----:|:------:|:----------------:|------------------------------------------|
+|09.11.16|18h00-19h25|Ecriture du rapport|Fin de l'écriture de la partie _Conception_, et écriture de la _Conclusion_|
+|09.11.16|16h45-17h30|Ecriture du rapport|Début de l'écriture de la partie _Conception_|
+|09.11.16|10h30-12h30|Ecriture du rapport|Fin de l'écriture de la partie _Analyse_|
 |03.11.16|08h30-11h45|Ecriture du rapport|Mise en place du plan et écriture des parties _Résumé_, _Introduction_ et début de l'_Analyse_|
 |27.10.16|10h45-11h45|Débogage _auto-discovery_|L'_auto-discovery_ ne fonctionne toujours pas. Plusieurs outils ont été utilisés afin d'essayer de trouver le problème. Aucune exception n'est lancée du côté du téléphone. Il semblerait même qu'aucun paquet ne soit envoyé, selon des tests avec _Wireshark_. Le paquet devrait être reçu de toutes façon par le PC, étant donné que celui-ci est envoyé sur l'adresse _broadcast_. Cette fonctionnalité à été mise de côté pour le moment, vu qu'elle n'est pas "vitale", afin d'éviter de perdre trop de temps sur ce problème. Je reviendrai sur cette fonctionnalité en fin de projet, en fonction du temps restant.|
 |27.10.16|08h30-10h30|Implémentation _auto-discovery_|Il serait plus simple pour l'utilisateur final que le téléphone se connecte de lui-même au serveur. Il en effet plutôt complexe d'entrer une adresse IP avec le Cardboard... Les tests avec le PC sont fructueux, mais ne fonctionne pas encore avec le téléphone.|
