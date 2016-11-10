@@ -2,6 +2,7 @@
 
 | Date | Heures | Travail accompli | Remarques/Objectifs atteints/Difficultés |
 |:----:|:------:|:----------------:|------------------------------------------|
+|10.11.16|08h30-09h00|Détection sortie souris|Lorsque la souris sort de la fenêtre de capture, le serveur envoie un message au client. Pour l'instant, quand le téléphone reçoit cet évènement, il vibre pendant 0.5s|
 |09.11.16|18h00-19h25|Ecriture du rapport|Fin de l'écriture de la partie _Conception_, et écriture de la _Conclusion_|
 |09.11.16|16h45-17h30|Ecriture du rapport|Début de l'écriture de la partie _Conception_|
 |09.11.16|10h30-12h30|Ecriture du rapport|Fin de l'écriture de la partie _Analyse_|
