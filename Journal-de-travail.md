@@ -2,6 +2,7 @@
 
 | Date | Heures | Travail accompli | Remarques/Objectifs atteints/Difficultés |
 |:----:|:------:|:----------------:|------------------------------------------|
+|17.11.16|08h30-09h30|Changement de skybox|Il est désormais possible de changer la skybox à la volée. Malgré tout, ce processus reste très lent, et nécessite donc une amélioration pour la version finale.|
 |16.11.16|13h30-17h30|Implémentation d'une _skybox_ dans la scène|Implémentation de la skybox qui contiendra le panorama _StreetView_. Cette implémentation a été très problèmatique, ce qui est très certainement dû à mon manque de connaissances en OpenGL. J'ai trouvé très difficile à débugger cette partie, car je me suis souvent retrouvé avec un écran noir, et aucune erreur ou exception n'était lancée. Je me suis aussi fait avoir car je lisais la documentation d'OpenGL ES, mais qu'il y a des différences minimes entre la version officielle et celle d'Android.|
 |10.11.16|08h30-09h00|Détection sortie souris|Lorsque la souris sort de la fenêtre de capture, le serveur envoie un message au client. Pour l'instant, quand le téléphone reçoit cet évènement, il vibre pendant 0.5s|
 |09.11.16|18h00-19h25|Ecriture du rapport|Fin de l'écriture de la partie _Conception_, et écriture de la _Conclusion_|
