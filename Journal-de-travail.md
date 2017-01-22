@@ -2,6 +2,8 @@
 
 | Date | Heures | Travail accompli | Remarques/Objectifs atteints/Difficultés |
 |:----:|:------:|:----------------:|------------------------------------------|
+|22.01.17|11h00-12h30|Fin écriture documentation|N/A|
+|21.01.17|14h00-15h20|Suite écriture documentation|N/A|
 |20.01.17|16h25-17h50|Suite écriture documentation|N/A|
 |20.01.17|14h15-15h45|Suite écriture documentation|N/A|
 |19.01.17|08h15-11h30|Divers bugfix & Début documentation|Correction de l'affichage (L'image était retournée verticalement, car elle s'affichait sur l'extérieur du cube), correction du calcul de la position de la nouvelle skybox|
