@@ -2,6 +2,7 @@
 
 | Date | Heures | Travail accompli | Remarques/Objectifs atteints/Difficultés |
 |:----:|:------:|:----------------:|------------------------------------------|
+|25.01.17|16h40-17h05|Fichier de configuration|Le serveur peut avoir un fichier de configuration désormais, afin de paramétrer les différents ports utilisés.|
 |25.01.17|15h50-16h40|Amélioration performances|Grande amélioration des performances de l'application suite à l'ajout de multithreading. En effet, la recherche d'une skybox bloquait toute l'application, maintenant elle se déroule dans un thread séparé, ce qui rend l'application très fluide. Mais il est désormais possible de se rendre dans une skybox alors que celle-ci n'est pas encore chargée...|
 |25.01.17|10h15-11h15|Activité de configuration|Ajout d'une activité de configuration avant le lancement de l'activité _Cardboard_, afin de pouvoir paramétrer l'adresse IP du serveur ainsi que la position de départ (latitude, longitude)|
 |22.01.17|11h00-12h30|Fin écriture documentation|N/A|
